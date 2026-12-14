@@ -1,0 +1,17 @@
+[project]
+name = "eyecandy-mcp"
+version = "0.1.0"
+description = "MCP server for a local copy of the Eyecandy visual technique library"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.3", "pydantic>=2.7"]
+
+[project.scripts]
+eyecandy-mcp = "eyecandy_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eyecandy_mcp"]

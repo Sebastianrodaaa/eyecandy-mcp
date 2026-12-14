@@ -1,0 +1,44 @@
+<!-- Read-only questions answered against the bundled seed data (136 techniques).
+     Answers change if you edit the data file; regenerate the seed with scripts/build_seed.py to reset. -->
+<evaluation>
+  <qa_pair>
+    <question>In the Eyecandy library, the technique displayed as "Fast Motion" is stored under a different slug that names the filming method behind it. What is that slug?</question>
+    <answer>undercranking</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which two categories in the library tie for the most techniques? Give their category keys in alphabetical order, separated by a comma.</question>
+    <answer>camera-movement, vfx-compositing</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Snorricam lists a related technique that, in turn, lists a related technique other than Snorricam. That second technique is a camera locked in one position for the whole shot. What is its display name?</question>
+    <answer>Fixed Cam</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many techniques are in the Lens &amp; Optics category?</question>
+    <answer>11</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Exactly two techniques carry the tag "drone". One is Aerial. What is the other one's slug?</question>
+    <answer>fpv-drone</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Sorted alphabetically by display name, which technique comes last in the Time &amp; Speed category?</question>
+    <answer>Step-print</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Several techniques are tagged "miniature". Which of them belongs to the Animation &amp; Craft category? Give its display name.</question>
+    <answer>Diorama</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Only one technique lists the slug "zoom-in" among its related techniques. That technique keeps the subject the same size while the background stretches. What category key is it filed under?</question>
+    <answer>lens-optics</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many techniques carry the tag "loop"?</question>
+    <answer>6</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>The technique with slug "trip" describes visuals that mimic intoxication or hallucination. What is its display name?</question>
+    <answer>Altered state</answer>
+  </qa_pair>
+</evaluation>

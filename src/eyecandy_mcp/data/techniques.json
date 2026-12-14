@@ -1,0 +1,2039 @@
+{
+  "version": 1,
+  "categories": {
+    "camera-movement": "Camera Movement",
+    "angle-framing": "Angle & Framing",
+    "lens-optics": "Lens & Optics",
+    "editing-transitions": "Editing & Transitions",
+    "time-speed": "Time & Speed",
+    "vfx-compositing": "VFX & Compositing",
+    "light-color": "Light & Color",
+    "animation-craft": "Animation & Craft",
+    "style-aesthetic": "Style & Aesthetic",
+    "format-subject": "Format & Subject"
+  },
+  "techniques": [
+    {
+      "slug": "aerial",
+      "name": "Aerial",
+      "category": "camera-movement",
+      "description": "Shots taken from high above, usually by drone or helicopter, revealing scale and geography.",
+      "tags": [
+        "drone",
+        "establishing",
+        "scale"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/aerial"
+    },
+    {
+      "slug": "trip",
+      "name": "Altered state",
+      "category": "style-aesthetic",
+      "description": "Visuals that mimic intoxication, dreams or hallucination through warping, color and time distortion.",
+      "tags": [
+        "psychedelic",
+        "hallucination",
+        "surreal"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/trip"
+    },
+    {
+      "slug": "traditional",
+      "name": "Animation",
+      "category": "animation-craft",
+      "description": "Hand-drawn or frame-by-frame animation, used alone or inside live action.",
+      "tags": [
+        "2d",
+        "hand-drawn",
+        "cel"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/traditional"
+    },
+    {
+      "slug": "anthropomorphism",
+      "name": "Anthropo",
+      "category": "style-aesthetic",
+      "description": "Objects, animals or products given human faces, traits or behaviour.",
+      "tags": [
+        "character",
+        "personification"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/anthropomorphism"
+    },
+    {
+      "slug": "arc-movement",
+      "name": "Arc",
+      "category": "camera-movement",
+      "description": "The camera travels on a curved path around the subject while keeping it framed.",
+      "tags": [
+        "orbit",
+        "circular",
+        "dolly"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/arc-movement"
+    },
+    {
+      "slug": "architexture",
+      "name": "Architexture",
+      "category": "style-aesthetic",
+      "description": "Buildings and built surfaces framed as graphic texture and pattern.",
+      "tags": [
+        "architecture",
+        "pattern",
+        "geometry"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/architexture"
+    },
+    {
+      "slug": "bolt-cam",
+      "name": "Bolt Cam",
+      "category": "camera-movement",
+      "description": "Very fast, precise robotic-arm camera moves, often paired with high-speed footage in product and food spots.",
+      "tags": [
+        "robotic",
+        "motion control",
+        "high speed",
+        "product"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/bolt-cam"
+    },
+    {
+      "slug": "boomerang",
+      "name": "Boomerang",
+      "category": "time-speed",
+      "description": "A short clip that plays forward, then backward, in a loop.",
+      "tags": [
+        "loop",
+        "reverse"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/boomerang"
+    },
+    {
+      "slug": "breakdown",
+      "name": "BTS",
+      "category": "format-subject",
+      "description": "Behind-the-scenes footage that shows how a shot or effect was made.",
+      "tags": [
+        "behind the scenes",
+        "making of"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/breakdown"
+    },
+    {
+      "slug": "bullet-time",
+      "name": "Bullet Time",
+      "category": "time-speed",
+      "description": "Time freezes or crawls while the viewpoint appears to move around the subject, often shot with a camera array.",
+      "tags": [
+        "camera array",
+        "frozen time",
+        "slow motion"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/bullet-time"
+    },
+    {
+      "slug": "camera-roll",
+      "name": "Camera Roll",
+      "category": "camera-movement",
+      "description": "The camera rotates around its lens axis, spinning the horizon.",
+      "tags": [
+        "rotation",
+        "barrel roll",
+        "disorienting"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/camera-roll"
+    },
+    {
+      "slug": "central-framing",
+      "name": "Central Framing",
+      "category": "angle-framing",
+      "description": "The subject sits dead center in a symmetrical composition.",
+      "tags": [
+        "symmetry",
+        "composition"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/central-framing"
+    },
+    {
+      "slug": "choreo",
+      "name": "Choreo",
+      "category": "format-subject",
+      "description": "Dance and choreographed movement staged for the camera.",
+      "tags": [
+        "dance",
+        "movement",
+        "performance"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/choreo"
+    },
+    {
+      "slug": "cinemagraph",
+      "name": "Cinemagraph",
+      "category": "vfx-compositing",
+      "description": "A still image where one small element moves in a seamless loop.",
+      "tags": [
+        "loop",
+        "still",
+        "living photo"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/cinemagraph"
+    },
+    {
+      "slug": "close-up",
+      "name": "Close-Up",
+      "category": "angle-framing",
+      "description": "A tight shot of a face or detail that fills the frame.",
+      "tags": [
+        "shot size",
+        "detail",
+        "emotion"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/close-up"
+    },
+    {
+      "slug": "collage",
+      "name": "Collage",
+      "category": "animation-craft",
+      "description": "Cut-out photos, textures and graphics layered into a collage, often animated.",
+      "tags": [
+        "cut-out",
+        "paper",
+        "layers"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/collage"
+    },
+    {
+      "slug": "color-shift",
+      "name": "Color Shift",
+      "category": "light-color",
+      "description": "Sudden or gradual changes in a scene's palette or grade.",
+      "tags": [
+        "grade",
+        "palette",
+        "hue"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/color-shift"
+    },
+    {
+      "slug": "conveyor",
+      "name": "Conveyor",
+      "category": "style-aesthetic",
+      "description": "Subjects or objects move through frame in a continuous line, as if on a conveyor belt.",
+      "tags": [
+        "procession",
+        "loop",
+        "lateral"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/conveyor"
+    },
+    {
+      "slug": "crash-transition",
+      "name": "Crash cut",
+      "category": "editing-transitions",
+      "description": "An abrupt cut to a jarringly different scene, often from loud to silent.",
+      "tags": [
+        "smash cut",
+        "contrast",
+        "shock"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/crash-transition"
+    },
+    {
+      "slug": "cut-ins",
+      "name": "Cut-ins",
+      "category": "editing-transitions",
+      "description": "Brief inserted shots of details within a scene to stress an action.",
+      "tags": [
+        "insert",
+        "detail"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/cut-ins"
+    },
+    {
+      "slug": "datamosh",
+      "name": "Datamosh",
+      "category": "vfx-compositing",
+      "description": "Corrupted video compression lets motion from one shot smear the pixels of another.",
+      "tags": [
+        "glitch",
+        "compression",
+        "i-frame"
+      ],
+      "aliases": [],
+      "related": [
+        "glitch",
+        "stutter"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/datamosh"
+    },
+    {
+      "slug": "model",
+      "name": "Diorama",
+      "category": "animation-craft",
+      "description": "Miniature sets or models filmed so they read as a small world.",
+      "tags": [
+        "miniature",
+        "model",
+        "practical"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/model"
+    },
+    {
+      "slug": "distortions",
+      "name": "Distortions",
+      "category": "vfx-compositing",
+      "description": "Warping, stretching or bending the image through lenses, glass or digital effects.",
+      "tags": [
+        "warp",
+        "refraction"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/distortions"
+    },
+    {
+      "slug": "dolly-shot",
+      "name": "Dolly",
+      "category": "camera-movement",
+      "description": "The camera moves toward or away from the subject on a dolly or track.",
+      "tags": [
+        "push in",
+        "pull out",
+        "track"
+      ],
+      "aliases": [],
+      "related": [
+        "dolly-zoom",
+        "trucking",
+        "tracking"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/dolly-shot"
+    },
+    {
+      "slug": "dolly-zoom",
+      "name": "Dolly Zoom",
+      "category": "lens-optics",
+      "description": "The camera dollies while the lens zooms the opposite way, so the subject keeps its size while the background stretches or squeezes.",
+      "tags": [
+        "vertigo",
+        "zoom",
+        "dolly",
+        "perspective"
+      ],
+      "aliases": [],
+      "related": [
+        "dolly-shot",
+        "zoom-in"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/dolly-zoom"
+    },
+    {
+      "slug": "double-dolly",
+      "name": "Double Dolly",
+      "category": "camera-movement",
+      "description": "Actor and camera both ride dollies, so the subject glides through the scene without walking.",
+      "tags": [
+        "glide",
+        "dolly",
+        "dreamlike"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/double-dolly"
+    },
+    {
+      "slug": "double-exposure",
+      "name": "Double Exposure",
+      "category": "vfx-compositing",
+      "description": "Two images superimposed in the same frame.",
+      "tags": [
+        "superimpose",
+        "overlay",
+        "blend"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/double-exposure"
+    },
+    {
+      "slug": "dreamcore",
+      "name": "Dreamcore",
+      "category": "style-aesthetic",
+      "description": "Nostalgic, uncanny, dreamlike imagery with soft colors and liminal spaces.",
+      "tags": [
+        "liminal",
+        "nostalgia",
+        "uncanny"
+      ],
+      "aliases": [],
+      "related": [
+        "wierdcore",
+        "surrealism"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/dreamcore"
+    },
+    {
+      "slug": "duplication",
+      "name": "Duplication",
+      "category": "vfx-compositing",
+      "description": "The same subject appears several times in one frame.",
+      "tags": [
+        "clone",
+        "multiplication"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/duplication"
+    },
+    {
+      "slug": "dutch-angle",
+      "name": "Dutch Angle",
+      "category": "angle-framing",
+      "description": "The camera is tilted so the horizon slants, suggesting unease.",
+      "tags": [
+        "canted",
+        "tilt",
+        "tension"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/dutch-angle"
+    },
+    {
+      "slug": "dystopian",
+      "name": "Dystopian",
+      "category": "style-aesthetic",
+      "description": "Bleak, oppressive futuristic worlds and imagery.",
+      "tags": [
+        "sci-fi",
+        "bleak",
+        "future"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/dystopian"
+    },
+    {
+      "slug": "echo-printing",
+      "name": "Echo print",
+      "category": "time-speed",
+      "description": "Copies of earlier frames are blended over the current one, leaving ghostly trails of motion.",
+      "tags": [
+        "trails",
+        "ghosting",
+        "frame blending"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/echo-printing"
+    },
+    {
+      "slug": "epiphany-shot",
+      "name": "Epiphany",
+      "category": "angle-framing",
+      "description": "A shot that marks a character's moment of realization, often a push-in on the face.",
+      "tags": [
+        "realization",
+        "push in",
+        "emotion"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/epiphany-shot"
+    },
+    {
+      "slug": "falling",
+      "name": "Falling",
+      "category": "format-subject",
+      "description": "Subjects, objects or the camera itself falling through space.",
+      "tags": [
+        "gravity",
+        "drop"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/falling"
+    },
+    {
+      "slug": "undercranking",
+      "name": "Fast Motion",
+      "category": "time-speed",
+      "description": "Footage shot at a low frame rate and played at normal speed, so action looks sped up.",
+      "tags": [
+        "undercrank",
+        "speed up",
+        "timelapse"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/undercranking"
+    },
+    {
+      "slug": "glitch",
+      "name": "Feedback",
+      "category": "vfx-compositing",
+      "description": "Video feedback loops and glitch artifacts that repeat and smear the image.",
+      "tags": [
+        "glitch",
+        "loop",
+        "analog"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/glitch"
+    },
+    {
+      "slug": "first-person-pov",
+      "name": "First-Person",
+      "category": "angle-framing",
+      "description": "The camera sees through a character's eyes.",
+      "tags": [
+        "pov",
+        "subjective"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/first-person-pov"
+    },
+    {
+      "slug": "fisheye",
+      "name": "Fisheye",
+      "category": "lens-optics",
+      "description": "An ultra-wide lens with strong barrel distortion.",
+      "tags": [
+        "wide",
+        "distortion",
+        "skate"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/fisheye"
+    },
+    {
+      "slug": "fixed-camera",
+      "name": "Fixed Cam",
+      "category": "camera-movement",
+      "description": "A camera locked in one position for the whole shot while the action plays out inside the frame.",
+      "tags": [
+        "static",
+        "locked off",
+        "tripod"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/fixed-camera"
+    },
+    {
+      "slug": "flash-cut",
+      "name": "Flash Cut",
+      "category": "editing-transitions",
+      "description": "Shots only a few frames long, flashed between longer shots.",
+      "tags": [
+        "subliminal",
+        "rapid"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/flash-cut"
+    },
+    {
+      "slug": "digital-overlay",
+      "name": "Floating UI",
+      "category": "vfx-compositing",
+      "description": "Interfaces, text or HUD graphics composited as if floating in the scene.",
+      "tags": [
+        "hud",
+        "interface",
+        "screen"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/digital-overlay"
+    },
+    {
+      "slug": "focal-shift",
+      "name": "Focal shift",
+      "category": "lens-optics",
+      "description": "Focus racks from one subject to another during the shot.",
+      "tags": [
+        "rack focus",
+        "pull focus"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/focal-shift"
+    },
+    {
+      "slug": "fourth-wall",
+      "name": "Fourth Wall",
+      "category": "format-subject",
+      "description": "A character acknowledges the audience, often looking or speaking into the lens.",
+      "tags": [
+        "direct address",
+        "meta"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/fourth-wall"
+    },
+    {
+      "slug": "fpv-drone",
+      "name": "FPV Drone",
+      "category": "camera-movement",
+      "description": "Fast, agile first-person-view drone flights through spaces.",
+      "tags": [
+        "drone",
+        "fpv",
+        "fly-through"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/fpv-drone"
+    },
+    {
+      "slug": "freeze-frame",
+      "name": "Freeze Frame",
+      "category": "time-speed",
+      "description": "The picture stops on a single frame while the sequence continues.",
+      "tags": [
+        "still",
+        "pause"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/freeze-frame"
+    },
+    {
+      "slug": "generative",
+      "name": "Generative",
+      "category": "animation-craft",
+      "description": "Visuals made by code, algorithms or AI systems.",
+      "tags": [
+        "code",
+        "ai",
+        "procedural"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/generative"
+    },
+    {
+      "slug": "digital-gesture",
+      "name": "Gesture",
+      "category": "vfx-compositing",
+      "description": "Hand gestures that seem to trigger or shape digital effects.",
+      "tags": [
+        "hands",
+        "interaction",
+        "magic"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/digital-gesture"
+    },
+    {
+      "slug": "ground-shot",
+      "name": "Ground Level",
+      "category": "angle-framing",
+      "description": "The camera sits on or just above the ground.",
+      "tags": [
+        "low",
+        "floor"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/ground-shot"
+    },
+    {
+      "slug": "halation",
+      "name": "Halation",
+      "category": "light-color",
+      "description": "A red-orange glow bleeding around bright highlights, typical of film stock.",
+      "tags": [
+        "film",
+        "glow",
+        "highlights"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/halation"
+    },
+    {
+      "slug": "shaky-cam",
+      "name": "Handheld",
+      "category": "camera-movement",
+      "description": "Handheld camera work with visible shake for immediacy.",
+      "tags": [
+        "handheld",
+        "documentary",
+        "verite"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/shaky-cam"
+    },
+    {
+      "slug": "hard-light",
+      "name": "Hard Light",
+      "category": "light-color",
+      "description": "Direct, undiffused light that casts crisp shadows.",
+      "tags": [
+        "shadows",
+        "contrast",
+        "sun"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/hard-light"
+    },
+    {
+      "slug": "haze",
+      "name": "Haze",
+      "category": "light-color",
+      "description": "Atmospheric haze or smoke that shows light beams and softens depth.",
+      "tags": [
+        "atmosphere",
+        "smoke",
+        "god rays"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/haze"
+    },
+    {
+      "slug": "high-angle",
+      "name": "High Angle",
+      "category": "angle-framing",
+      "description": "The camera looks down on the subject.",
+      "tags": [
+        "vulnerable",
+        "looking down"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/high-angle"
+    },
+    {
+      "slug": "infinite",
+      "name": "Infinite Loop",
+      "category": "editing-transitions",
+      "description": "A clip whose end matches its start, so it loops seamlessly.",
+      "tags": [
+        "loop",
+        "seamless"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/infinite"
+    },
+    {
+      "slug": "interview",
+      "name": "Interview",
+      "category": "format-subject",
+      "description": "Talking-head interview setups and how they are framed.",
+      "tags": [
+        "documentary",
+        "talking head"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/interview"
+    },
+    {
+      "slug": "jump-cut",
+      "name": "Jump cut",
+      "category": "editing-transitions",
+      "description": "A cut between two similar shots that makes time jump forward.",
+      "tags": [
+        "ellipsis",
+        "time skip"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/jump-cut"
+    },
+    {
+      "slug": "kaleidoscope",
+      "name": "Kaleidoscope",
+      "category": "vfx-compositing",
+      "description": "Mirrored, symmetrical repetitions of the image.",
+      "tags": [
+        "mirror",
+        "symmetry",
+        "pattern"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/kaleidoscope"
+    },
+    {
+      "slug": "lazy-susan",
+      "name": "Lazy Susan",
+      "category": "camera-movement",
+      "description": "The subject turns on a turntable, or the set spins, while the camera holds its position.",
+      "tags": [
+        "turntable",
+        "rotation"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/lazy-susan"
+    },
+    {
+      "slug": "floating",
+      "name": "Levitation",
+      "category": "vfx-compositing",
+      "description": "People or objects appear to float.",
+      "tags": [
+        "float",
+        "zero gravity"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/floating"
+    },
+    {
+      "slug": "light-flash",
+      "name": "Light Flash",
+      "category": "light-color",
+      "description": "Bursts or flashes of light used as accents or transitions.",
+      "tags": [
+        "strobe",
+        "flash",
+        "transition"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/light-flash"
+    },
+    {
+      "slug": "locked-on",
+      "name": "Locked-On",
+      "category": "camera-movement",
+      "description": "The camera is rigged to a subject or object, so it stays fixed in frame while the world moves around it.",
+      "tags": [
+        "rig",
+        "mounted",
+        "stabilized"
+      ],
+      "aliases": [],
+      "related": [
+        "snorricam",
+        "fixed-camera"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/locked-on"
+    },
+    {
+      "slug": "low-angle",
+      "name": "Low Angle",
+      "category": "angle-framing",
+      "description": "The camera looks up at the subject, adding power or scale.",
+      "tags": [
+        "hero",
+        "looking up"
+      ],
+      "aliases": [],
+      "related": [
+        "worms-eye",
+        "high-angle"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/low-angle"
+    },
+    {
+      "slug": "surrealism",
+      "name": "Magical realism",
+      "category": "style-aesthetic",
+      "description": "Impossible or surreal elements shown matter-of-factly in an otherwise real world.",
+      "tags": [
+        "surreal",
+        "impossible"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/surrealism"
+    },
+    {
+      "slug": "magnification",
+      "name": "Magnification",
+      "category": "lens-optics",
+      "description": "Macro or magnified views of tiny details.",
+      "tags": [
+        "macro",
+        "microscope",
+        "detail"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/magnification"
+    },
+    {
+      "slug": "masking",
+      "name": "Masking",
+      "category": "vfx-compositing",
+      "description": "Shapes or objects in the frame reveal or hide another image.",
+      "tags": [
+        "matte",
+        "reveal",
+        "wipe"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/masking"
+    },
+    {
+      "slug": "match-cut",
+      "name": "Match Cut",
+      "category": "editing-transitions",
+      "description": "A cut between two shots linked by matching shape, motion or composition.",
+      "tags": [
+        "graphic match",
+        "continuity"
+      ],
+      "aliases": [],
+      "related": [
+        "match-motion",
+        "transition"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/match-cut"
+    },
+    {
+      "slug": "match-motion",
+      "name": "Match motion",
+      "category": "editing-transitions",
+      "description": "A cut hidden inside a movement that carries from one shot into the next.",
+      "tags": [
+        "hidden cut",
+        "seamless",
+        "whip"
+      ],
+      "aliases": [],
+      "related": [
+        "match-cut",
+        "whip-pan"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/match-motion"
+    },
+    {
+      "slug": "match-split",
+      "name": "Match Split",
+      "category": "vfx-compositing",
+      "description": "The frame splits into sections that line up shapes or movement from different shots.",
+      "tags": [
+        "split",
+        "alignment"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/match-split"
+    },
+    {
+      "slug": "maximalism",
+      "name": "Maximalism",
+      "category": "style-aesthetic",
+      "description": "Dense frames packed with color, pattern and detail.",
+      "tags": [
+        "busy",
+        "color",
+        "excess"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/maximalism"
+    },
+    {
+      "slug": "mixed-media",
+      "name": "Mixed Media",
+      "category": "animation-craft",
+      "description": "Live action combined with animation, illustration or other media.",
+      "tags": [
+        "hybrid",
+        "illustration"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/mixed-media"
+    },
+    {
+      "slug": "morphing",
+      "name": "Morphing",
+      "category": "vfx-compositing",
+      "description": "One shape or face transforms smoothly into another.",
+      "tags": [
+        "morph",
+        "transform"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/morphing"
+    },
+    {
+      "slug": "motion-blur",
+      "name": "Motion Blur",
+      "category": "time-speed",
+      "description": "Streaks of blur from movement, often from long shutter times.",
+      "tags": [
+        "shutter",
+        "streak",
+        "speed"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/motion-blur"
+    },
+    {
+      "slug": "night-vision",
+      "name": "Night Vision",
+      "category": "light-color",
+      "description": "The green, grainy look of night-vision imaging.",
+      "tags": [
+        "infrared",
+        "surveillance"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/night-vision"
+    },
+    {
+      "slug": "object-portal",
+      "name": "Object Portal",
+      "category": "editing-transitions",
+      "description": "A transition through an object, such as a hole, door or lens, into another scene.",
+      "tags": [
+        "portal",
+        "transition"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/object-portal"
+    },
+    {
+      "slug": "as-object",
+      "name": "Object POV",
+      "category": "angle-framing",
+      "description": "The camera takes the viewpoint of an object, such as the inside of a fridge or mailbox.",
+      "tags": [
+        "pov",
+        "inanimate"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/as-object"
+    },
+    {
+      "slug": "omnidirectional",
+      "name": "Omnidirectional",
+      "category": "lens-optics",
+      "description": "360-degree footage reframed into unusual perspectives.",
+      "tags": [
+        "360",
+        "tiny planet",
+        "reframe"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/omnidirectional"
+    },
+    {
+      "slug": "overhead",
+      "name": "Overhead",
+      "category": "angle-framing",
+      "description": "A top-down shot looking straight down.",
+      "tags": [
+        "top down",
+        "bird's eye",
+        "flat lay"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/overhead"
+    },
+    {
+      "slug": "over-the-shoulder",
+      "name": "Over the Shoulder",
+      "category": "angle-framing",
+      "description": "The shot looks past one character's shoulder at another subject.",
+      "tags": [
+        "ots",
+        "dialogue"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/over-the-shoulder"
+    },
+    {
+      "slug": "pan",
+      "name": "Pan",
+      "category": "camera-movement",
+      "description": "The camera pivots horizontally from a fixed point.",
+      "tags": [
+        "horizontal",
+        "pivot"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/pan"
+    },
+    {
+      "slug": "parallax",
+      "name": "Parallax",
+      "category": "camera-movement",
+      "description": "Foreground and background move at different speeds, stressing depth; also used for 2.5D photo animation.",
+      "tags": [
+        "depth",
+        "2.5d",
+        "layers"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/parallax"
+    },
+    {
+      "slug": "pass-through",
+      "name": "Pass Through",
+      "category": "camera-movement",
+      "description": "The camera passes through windows, walls or tight gaps.",
+      "tags": [
+        "fly-through",
+        "impossible move"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/pass-through"
+    },
+    {
+      "slug": "pedestal",
+      "name": "Pedestal",
+      "category": "camera-movement",
+      "description": "The camera moves straight up or down without tilting.",
+      "tags": [
+        "vertical",
+        "boom",
+        "crane"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/pedestal"
+    },
+    {
+      "slug": "photogrammetry",
+      "name": "Photogrammetry",
+      "category": "vfx-compositing",
+      "description": "3D scans built from photographs, often shown as point clouds or textured models.",
+      "tags": [
+        "3d scan",
+        "point cloud",
+        "gaussian splat"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/photogrammetry"
+    },
+    {
+      "slug": "photography",
+      "name": "Photography",
+      "category": "format-subject",
+      "description": "Still photography and photo sequences used in motion work.",
+      "tags": [
+        "stills",
+        "photo"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/photography"
+    },
+    {
+      "slug": "pixel-art",
+      "name": "Pixel Art",
+      "category": "animation-craft",
+      "description": "Low-resolution, blocky pixel graphics.",
+      "tags": [
+        "8-bit",
+        "retro",
+        "game"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/pixel-art"
+    },
+    {
+      "slug": "probe-lens",
+      "name": "Probe",
+      "category": "lens-optics",
+      "description": "A long, thin probe lens that gets the camera very close to, or inside, tiny spaces.",
+      "tags": [
+        "macro",
+        "laowa",
+        "insect eye"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/probe-lens"
+    },
+    {
+      "slug": "product",
+      "name": "Product",
+      "category": "format-subject",
+      "description": "Cinematography built around showing off a product.",
+      "tags": [
+        "packshot",
+        "commercial"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/product"
+    },
+    {
+      "slug": "profile-shot",
+      "name": "Profile",
+      "category": "angle-framing",
+      "description": "The subject is filmed from the side.",
+      "tags": [
+        "side view"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/profile-shot"
+    },
+    {
+      "slug": "projections",
+      "name": "Projections",
+      "category": "light-color",
+      "description": "Images projected onto people, objects or surfaces.",
+      "tags": [
+        "projector",
+        "projection mapping"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/projections"
+    },
+    {
+      "slug": "quick-cuts",
+      "name": "Quick Cuts",
+      "category": "editing-transitions",
+      "description": "Fast-paced editing with many short shots.",
+      "tags": [
+        "montage",
+        "rapid",
+        "rhythm"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/quick-cuts"
+    },
+    {
+      "slug": "aspect-ratio-switch",
+      "name": "Ratio Switch",
+      "category": "format-subject",
+      "description": "The frame's aspect ratio changes partway through.",
+      "tags": [
+        "aspect ratio",
+        "letterbox"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/aspect-ratio-switch"
+    },
+    {
+      "slug": "reflections",
+      "name": "Reflections",
+      "category": "angle-framing",
+      "description": "Shots composed around mirrors, water or glass reflections.",
+      "tags": [
+        "mirror",
+        "glass",
+        "water"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/reflections"
+    },
+    {
+      "slug": "scale-shift",
+      "name": "Scale Shift",
+      "category": "vfx-compositing",
+      "description": "A subject's size relative to its world changes, making it giant or tiny.",
+      "tags": [
+        "scale",
+        "giant",
+        "miniature"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/scale-shift"
+    },
+    {
+      "slug": "screen-in-screen",
+      "name": "Screen in Screen",
+      "category": "vfx-compositing",
+      "description": "Screens inside the frame show other footage.",
+      "tags": [
+        "screens",
+        "nested",
+        "monitor"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/screen-in-screen"
+    },
+    {
+      "slug": "set-transition",
+      "name": "Set Transition",
+      "category": "editing-transitions",
+      "description": "The set changes around the subject in camera, moving from one scene to the next in a single shot.",
+      "tags": [
+        "in-camera",
+        "oner",
+        "practical"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/set-transition"
+    },
+    {
+      "slug": "shadow-box",
+      "name": "Shadow Box",
+      "category": "light-color",
+      "description": "Shadow-play staging where silhouettes and cast shadows become the image.",
+      "tags": [
+        "shadow play",
+        "silhouette"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/shadow-box"
+    },
+    {
+      "slug": "focal-focus",
+      "name": "Shallow Focus",
+      "category": "lens-optics",
+      "description": "A narrow depth of field that isolates the subject against a blurred background.",
+      "tags": [
+        "bokeh",
+        "depth of field"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/focal-focus"
+    },
+    {
+      "slug": "silhouette",
+      "name": "Silhouette",
+      "category": "light-color",
+      "description": "Subjects backlit so they read as dark shapes.",
+      "tags": [
+        "backlight",
+        "shape"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/silhouette"
+    },
+    {
+      "slug": "slit-scan",
+      "name": "Slit-scan",
+      "category": "vfx-compositing",
+      "description": "Images built from thin slices captured over time, producing warped, stretched motion.",
+      "tags": [
+        "time slice",
+        "warp"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/slit-scan"
+    },
+    {
+      "slug": "slow-motion",
+      "name": "Slow Motion",
+      "category": "time-speed",
+      "description": "Footage shot at a high frame rate and played back slower than real time.",
+      "tags": [
+        "overcrank",
+        "high speed"
+      ],
+      "aliases": [],
+      "related": [
+        "speed-ramping",
+        "bullet-time",
+        "undercranking"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/slow-motion"
+    },
+    {
+      "slug": "snorricam",
+      "name": "Snorricam",
+      "category": "camera-movement",
+      "description": "A camera rigged to the actor's body faces them, so they stay fixed while the world moves.",
+      "tags": [
+        "body mount",
+        "rig",
+        "disorienting"
+      ],
+      "aliases": [],
+      "related": [
+        "locked-on",
+        "camera-roll"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/snorricam"
+    },
+    {
+      "slug": "speed-ramping",
+      "name": "Speed Ramp",
+      "category": "time-speed",
+      "description": "Playback speed changes within one shot, for example from real time to slow motion.",
+      "tags": [
+        "ramp",
+        "time remap"
+      ],
+      "aliases": [],
+      "related": [
+        "slow-motion",
+        "undercranking"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/speed-ramping"
+    },
+    {
+      "slug": "split-diopter",
+      "name": "Split Diopter",
+      "category": "lens-optics",
+      "description": "A half-lens that keeps a near and a far subject in focus at once.",
+      "tags": [
+        "deep focus",
+        "diopter"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/split-diopter"
+    },
+    {
+      "slug": "split-screen",
+      "name": "Split Screen",
+      "category": "editing-transitions",
+      "description": "The frame is divided to show two or more shots at once.",
+      "tags": [
+        "multi-panel",
+        "simultaneous"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/split-screen"
+    },
+    {
+      "slug": "spotlight",
+      "name": "Spotlight",
+      "category": "light-color",
+      "description": "A tight pool of light picks out the subject against darkness.",
+      "tags": [
+        "pool of light",
+        "theatrical"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/spotlight"
+    },
+    {
+      "slug": "step-printing",
+      "name": "Step-print",
+      "category": "time-speed",
+      "description": "Frames are repeated or dropped to give a stuttering, smeared motion.",
+      "tags": [
+        "frame repeat",
+        "stutter",
+        "wong kar-wai"
+      ],
+      "aliases": [],
+      "related": [
+        "echo-printing",
+        "stutter"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/step-printing"
+    },
+    {
+      "slug": "stop-motion",
+      "name": "Stop Motion",
+      "category": "animation-craft",
+      "description": "Physical objects moved a little between single frames to create motion.",
+      "tags": [
+        "claymation",
+        "frame by frame"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/stop-motion"
+    },
+    {
+      "slug": "stutter",
+      "name": "Stutter",
+      "category": "editing-transitions",
+      "description": "Short repeated frames or micro-cuts that make motion stutter.",
+      "tags": [
+        "repeat",
+        "glitch"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/stutter"
+    },
+    {
+      "slug": "stylistic-suck",
+      "name": "Stylistic Suck",
+      "category": "style-aesthetic",
+      "description": "Deliberately crude, lo-fi or 'bad' aesthetics used as a style.",
+      "tags": [
+        "lo-fi",
+        "ugly",
+        "diy"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/stylistic-suck"
+    },
+    {
+      "slug": "tableau-shots",
+      "name": "Tableau",
+      "category": "angle-framing",
+      "description": "A wide, static, staged composition, like a living painting.",
+      "tags": [
+        "static",
+        "staged",
+        "symmetry"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/tableau-shots"
+    },
+    {
+      "slug": "thermal",
+      "name": "Thermal",
+      "category": "light-color",
+      "description": "Heat-map imagery from thermal cameras.",
+      "tags": [
+        "infrared",
+        "heat map"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/thermal"
+    },
+    {
+      "slug": "tilt",
+      "name": "Tilt",
+      "category": "camera-movement",
+      "description": "The camera pivots vertically from a fixed point.",
+      "tags": [
+        "vertical",
+        "pivot"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/tilt"
+    },
+    {
+      "slug": "tilt-shift",
+      "name": "Tilt Shift",
+      "category": "lens-optics",
+      "description": "Selective focus that makes real scenes look like miniatures.",
+      "tags": [
+        "miniature",
+        "selective focus"
+      ],
+      "aliases": [],
+      "related": [
+        "model",
+        "focal-focus"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/tilt-shift"
+    },
+    {
+      "slug": "tracking",
+      "name": "Tracking",
+      "category": "camera-movement",
+      "description": "The camera follows a moving subject.",
+      "tags": [
+        "follow",
+        "steadicam"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/tracking"
+    },
+    {
+      "slug": "transformation",
+      "name": "Transformation",
+      "category": "vfx-compositing",
+      "description": "A subject or setting turns into something else.",
+      "tags": [
+        "change",
+        "morph"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/transformation"
+    },
+    {
+      "slug": "transition",
+      "name": "Transitions",
+      "category": "editing-transitions",
+      "description": "Inventive ways to move from one shot or scene to the next.",
+      "tags": [
+        "transition",
+        "cut"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/transition"
+    },
+    {
+      "slug": "trucking",
+      "name": "Trucking",
+      "category": "camera-movement",
+      "description": "The camera moves sideways, parallel to the subject.",
+      "tags": [
+        "lateral",
+        "crab"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/trucking"
+    },
+    {
+      "slug": "two-shot",
+      "name": "Two Shot",
+      "category": "angle-framing",
+      "description": "Two subjects share the frame.",
+      "tags": [
+        "pair",
+        "dialogue"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/two-shot"
+    },
+    {
+      "slug": "typography",
+      "name": "Typography",
+      "category": "vfx-compositing",
+      "description": "Text and type as the main visual element.",
+      "tags": [
+        "kinetic type",
+        "titles",
+        "text"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/typography"
+    },
+    {
+      "slug": "ultra-wide-zero-d",
+      "name": "Ultra Wide",
+      "category": "lens-optics",
+      "description": "Extremely wide lenses that show huge fields of view with little distortion.",
+      "tags": [
+        "wide angle",
+        "rectilinear"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/ultra-wide-zero-d"
+    },
+    {
+      "slug": "underwater",
+      "name": "Underwater",
+      "category": "format-subject",
+      "description": "Footage shot beneath the water's surface.",
+      "tags": [
+        "water",
+        "submerged"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/underwater"
+    },
+    {
+      "slug": "video-game",
+      "name": "Video Game",
+      "category": "style-aesthetic",
+      "description": "Visual language borrowed from video games.",
+      "tags": [
+        "game",
+        "hud",
+        "3d"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/video-game"
+    },
+    {
+      "slug": "video-portraits",
+      "name": "Video Portraits",
+      "category": "format-subject",
+      "description": "Moving portraits where subjects hold still for the camera.",
+      "tags": [
+        "portrait",
+        "still subject"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/video-portraits"
+    },
+    {
+      "slug": "vignette",
+      "name": "Vignette",
+      "category": "light-color",
+      "description": "Darkened or blurred edges that draw the eye to the center.",
+      "tags": [
+        "edges",
+        "falloff"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/vignette"
+    },
+    {
+      "slug": "vhs",
+      "name": "Vintage",
+      "category": "style-aesthetic",
+      "description": "Retro looks such as VHS, film grain and old broadcast formats.",
+      "tags": [
+        "vhs",
+        "retro",
+        "film grain"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/vhs"
+    },
+    {
+      "slug": "void",
+      "name": "Void",
+      "category": "style-aesthetic",
+      "description": "Subjects placed in an empty, featureless space.",
+      "tags": [
+        "infinite white",
+        "empty",
+        "minimal"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/void"
+    },
+    {
+      "slug": "voyeur",
+      "name": "Voyeur",
+      "category": "angle-framing",
+      "description": "Shots framed as if secretly watching, through gaps or windows or from afar.",
+      "tags": [
+        "surveillance",
+        "hidden"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/voyeur"
+    },
+    {
+      "slug": "wandering",
+      "name": "Wandering",
+      "category": "camera-movement",
+      "description": "A drifting camera that roams the space without a fixed subject.",
+      "tags": [
+        "drift",
+        "floating"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/wandering"
+    },
+    {
+      "slug": "wierdcore",
+      "name": "Weirdcore",
+      "category": "style-aesthetic",
+      "description": "Unsettling, low-fi internet imagery mixing odd text, clip art and liminal spaces.",
+      "tags": [
+        "internet",
+        "uncanny",
+        "liminal"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/wierdcore"
+    },
+    {
+      "slug": "whip-pan",
+      "name": "Whip Pan",
+      "category": "camera-movement",
+      "description": "A pan so fast the image blurs, often used to hide a cut.",
+      "tags": [
+        "swish pan",
+        "transition"
+      ],
+      "aliases": [],
+      "related": [
+        "pan",
+        "match-motion"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/whip-pan"
+    },
+    {
+      "slug": "wide-shot",
+      "name": "Wide shot",
+      "category": "angle-framing",
+      "description": "A shot showing the full subject within its surroundings.",
+      "tags": [
+        "establishing",
+        "shot size"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/wide-shot"
+    },
+    {
+      "slug": "wigglegram",
+      "name": "Wigglegram",
+      "category": "vfx-compositing",
+      "description": "Frames from slightly different viewpoints alternate quickly, creating a jittery 3D effect.",
+      "tags": [
+        "stereo",
+        "3d",
+        "jitter"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/wigglegram"
+    },
+    {
+      "slug": "worms-eye",
+      "name": "Worms-Eye",
+      "category": "angle-framing",
+      "description": "An extreme low angle looking straight up from the ground.",
+      "tags": [
+        "extreme low",
+        "looking up"
+      ],
+      "aliases": [],
+      "related": [
+        "low-angle",
+        "ground-shot"
+      ],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/worms-eye"
+    },
+    {
+      "slug": "x-ray",
+      "name": "X-Ray",
+      "category": "vfx-compositing",
+      "description": "See-through imagery that reveals what is inside people or objects.",
+      "tags": [
+        "see-through",
+        "inside"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/x-ray"
+    },
+    {
+      "slug": "zoetrope",
+      "name": "Zoetrope",
+      "category": "animation-craft",
+      "description": "Sequential figures on a spinning drum or platter that animate when strobed or filmed.",
+      "tags": [
+        "3d zoetrope",
+        "strobe",
+        "loop"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/zoetrope"
+    },
+    {
+      "slug": "zoom-in",
+      "name": "Zoom",
+      "category": "lens-optics",
+      "description": "Changing focal length to move closer or farther, including crash zooms and infinite zooms.",
+      "tags": [
+        "crash zoom",
+        "infinite zoom",
+        "focal length"
+      ],
+      "aliases": [],
+      "related": [],
+      "examples": [],
+      "url": "https://eyecannndy.com/technique/zoom-in"
+    }
+  ]
+}

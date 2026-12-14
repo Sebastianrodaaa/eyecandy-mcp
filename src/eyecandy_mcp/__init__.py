@@ -1,0 +1,1 @@
+"""Eyecandy MCP server."""
