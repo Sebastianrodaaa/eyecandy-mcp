@@ -1,286 +1,149 @@
-<!-- README structure based on https://github.com/othneildrew/Best-README-Template -->
-<a id="readme-top"></a>
+![eyecandy — every shot has a name](docs/screenshots/banner.png)
 
-<!-- PROJECT SHIELDS -->
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
+eyecandy-mcp gives an AI assistant the vocabulary of the moving image. It is an MCP server over a local library of
+136 film and video techniques, from dolly zooms and datamoshing to snorricams, slit-scans and step-printing. Ask
+"what makes a shot feel disorienting?" and the model searches the library instead of guessing, then records the
+examples you teach it. Everything lives in one JSON file on your machine. Nothing is fetched from the web.
 
+`#model-context-protocol` `#mcp-server` `#filmmaking` `#cinematography` `#visual-effects` `#creative-tools` `#claude` `#local-first`
 
+[![license](https://img.shields.io/badge/license-MIT-000000?style=flat-square&labelColor=ffffff)](LICENSE)
+[![python](https://img.shields.io/badge/python-3.10%2B-000000?style=flat-square&labelColor=ffffff)](pyproject.toml)
+[![mcp](https://img.shields.io/badge/mcp%20sdk-2.3-000000?style=flat-square&labelColor=ffffff)](https://github.com/modelcontextprotocol/python-sdk)
+[![techniques](https://img.shields.io/badge/techniques-136-000000?style=flat-square&labelColor=ffffff)](src/eyecandy_mcp/data/techniques.json)
+[![network](https://img.shields.io/badge/network-none-000000?style=flat-square&labelColor=ffffff)](#limitations)
 
-<!-- PROJECT LOGO -->
-<br />
-<div align="center">
-  <h3 align="center">eyecandy-mcp</h3>
+## The Problem
 
-  <p align="center">
-    An MCP server that gives Claude and other AI assistants a searchable library of visual techniques: camera moves, edits, lens tricks, VFX and styles.
-    <br />
-    <a href="#usage"><strong>See the tools »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/Sebastianrodaaa/eyecandy-mcp/issues/new?labels=bug">Report Bug</a>
-    &middot;
-    <a href="https://github.com/Sebastianrodaaa/eyecandy-mcp/issues/new?labels=enhancement">Request Feature</a>
-  </p>
-</div>
+A director says "do the Vertigo thing" and an editor knows what they mean. A language model often doesn't. It mixes
+up a dolly and a zoom, invents names, or describes a technique without naming it, which makes the answer impossible
+to search. [Eyecandy](https://eyecannndy.com/) solved this for people with a visual index of named techniques.
+eyecandy-mcp puts the same index where an agent can reach it: a fixed list of names and slugs, a short definition
+for each, categories, tags, links between related techniques, and room for real examples.
 
+## Mechanism
 
-
-<!-- TABLE OF CONTENTS -->
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#built-with">Built With</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Getting Started</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
-      </ul>
-    </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#the-data">The Data</a></li>
-    <li><a href="#development">Development</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#contributing">Contributing</a></li>
-    <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
-  </ol>
-</details>
-
-
-
-<!-- ABOUT THE PROJECT -->
-## About The Project
-
-[Eyecandy](https://eyecannndy.com/) is a visual library of film and video techniques, such as dolly zooms, datamoshing, bullet time and snorricams. This project is an [MCP](https://modelcontextprotocol.io) server that brings that vocabulary into your AI assistant, so you can ask things like:
-
-* *"What techniques make a scene feel disorienting?"*
-* *"Give me three random lens tricks for a music video."*
-* *"What's the difference between a dolly zoom and a crash zoom?"*
-* *"Add Vertigo (Hitchcock, 1958) as an example of the dolly zoom."*
-
-The server runs entirely on **local data**: a JSON file on your machine that ships with 136 techniques and grows as you add your own techniques and examples. It never contacts eyecannndy.com.
-
-> **Not affiliated with Eyecandy.** This is an unofficial companion project. Technique names and slugs follow the Eyecandy index, and every technique links back to its page on the site. All descriptions, categories and tags are original summaries written for this project.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-### Built With
-
-* [![Python][Python-shield]][Python-url]
-* [![MCP][MCP-shield]][MCP-url]
-* [![Pydantic][Pydantic-shield]][Pydantic-url]
-* [![uv][uv-shield]][uv-url]
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- GETTING STARTED -->
-## Getting Started
-
-### Prerequisites
-
-* [uv](https://docs.astral.sh/uv/), which installs Python 3.10+ and the dependencies for you
-  ```sh
-  curl -LsSf https://astral.sh/uv/install.sh | sh
-  ```
-
-### Installation
-
-1. Clone the repo
-   ```sh
-   git clone https://github.com/Sebastianrodaaa/eyecandy-mcp.git
-   cd eyecandy-mcp
-   ```
-2. Install dependencies
-   ```sh
-   uv sync
-   ```
-3. Register the server with your MCP client.
-
-   **Claude Code**
-   ```sh
-   claude mcp add eyecandy -- uv run --directory /absolute/path/to/eyecandy-mcp eyecandy-mcp
-   ```
-
-   **Claude Desktop** (`claude_desktop_config.json`)
-   ```json
-   {
-     "mcpServers": {
-       "eyecandy": {
-         "command": "uv",
-         "args": ["run", "--directory", "/absolute/path/to/eyecandy-mcp", "eyecandy-mcp"],
-         "env": { "EYECANDY_DATA_PATH": "/optional/path/to/your/techniques.json" }
-       }
-     }
-   }
-   ```
-   Leave out `env` to use the bundled data.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- USAGE EXAMPLES -->
-## Usage
-
-| Tool | What it does |
-|---|---|
-| `eyecandy_list_categories` | Lists the 10 categories and how many techniques each has |
-| `eyecandy_list_techniques` | Browses techniques, with an optional category filter, sorting and pagination |
-| `eyecandy_search_techniques` | Searches names, aliases, tags, descriptions and examples by keyword, best matches first |
-| `eyecandy_get_technique` | Returns full detail by slug, name or alias, and suggests close matches on a typo |
-| `eyecandy_random_technique` | Picks random techniques for inspiration |
-| `eyecandy_save_technique` | Creates a technique or updates its fields *(writes the data file)* |
-| `eyecandy_add_example` | Records a real-world example: title, creator, year, url and notes *(writes the data file)* |
-
-Read tools accept `response_format`: `markdown` (the default, easy to read) or `json` (structured).
-
-**Categories:** Camera Movement · Angle & Framing · Lens & Optics · Editing & Transitions · Time & Speed · VFX & Compositing · Light & Color · Animation & Craft · Style & Aesthetic · Format & Subject
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- DATA -->
-## The Data
-
-* **Default:** the server reads `src/eyecandy_mcp/data/techniques.json`, generated by `scripts/build_seed.py`.
-* **Your own file:** set `EYECANDY_DATA_PATH`. The server reloads the file whenever it changes on disk, and the write tools save to it safely.
-* **Shape:**
-  ```json
-  {
-    "version": 1,
-    "categories": { "lens-optics": "Lens & Optics" },
-    "techniques": [{
-      "slug": "dolly-zoom",
-      "name": "Dolly Zoom",
-      "category": "lens-optics",
-      "description": "The camera dollies while the lens zooms the opposite way...",
-      "tags": ["vertigo", "zoom"],
-      "aliases": ["zolly"],
-      "related": ["dolly-shot", "zoom-in"],
-      "examples": [{ "title": "Vertigo", "creator": "Alfred Hitchcock", "year": 1958 }],
-      "url": "https://eyecannndy.com/technique/dolly-zoom"
-    }]
-  }
-  ```
-
-Running `scripts/build_seed.py` again overwrites the bundled file, including any edits made through the tools.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- DEVELOPMENT -->
-## Development
-
-```sh
-uv run python scripts/smoke.py      # exercises every tool; writes go to a temp copy
-npx @modelcontextprotocol/inspector uv run eyecandy-mcp   # interactive UI (needs Node)
+```
+                ┌──────────── read ────────────┐
+ techniques ──▶ │ list · search · get · random │ ──▶  markdown for the model
+   .json        │ categories                   │      json for programs
+     ▲          └──────────────────────────────┘
+     │          ┌──────────── write ───────────┐
+     └───────── │ save technique · add example │  ◀── what you teach it
+     atomic     └──────────────────────────────┘
 ```
 
-`evaluation.xml` holds 10 read-only questions, with answers taken from the bundled data, for testing how well a model uses the tools.
+The server loads `techniques.json` and reloads it whenever the file changes on disk, so manual edits show up
+without a restart. Search ranks results: every query word must appear somewhere in a technique, and matches in the
+name or an alias outrank matches in tags, which outrank matches in descriptions and examples. Writes go to a
+temporary file that then replaces the original, so a crash mid-save cannot leave half a library. A lookup that finds
+nothing returns the closest names, so the model can correct itself.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+## In Use
 
+A real call to `eyecandy_search_techniques` with `query="focus"`:
 
+```
+# Search: focus
 
-<!-- ROADMAP -->
-## Roadmap
+Showing 1–4 of 4.
 
-- [x] Search, browse and detail tools
-- [x] Write tools for techniques and examples
-- [x] Smoke test and evaluation set
-- [ ] Curated examples for every technique
-- [ ] Streamable HTTP transport for remote use
-- [ ] Import from CSV / spreadsheet
-- [ ] Publish to PyPI so it runs with `uvx eyecandy-mcp`
+- **Shallow Focus** (`focal-focus`, Lens & Optics): A narrow depth of field that isolates the subject against a blurred background. — _bokeh, depth of field_
+- **Focal shift** (`focal-shift`, Lens & Optics): Focus racks from one subject to another during the shot. — _rack focus, pull focus_
+- **Split Diopter** (`split-diopter`, Lens & Optics): A half-lens that keeps a near and a far subject in focus at once. — _deep focus, diopter_
+- **Tilt Shift** (`tilt-shift`, Lens & Optics): Selective focus that makes real scenes look like miniatures. — _miniature, selective focus_
+```
 
-See the [open issues](https://github.com/Sebastianrodaaa/eyecandy-mcp/issues) for a full list of proposed features (and known issues).
+A typo is answered with suggestions rather than a bare failure:
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+```
+eyecandy_get_technique("dolly zom")
+→ No technique matches 'dolly zom'. Did you mean: Dolly Zoom (`dolly-zoom`), Dolly (`dolly-shot`)?
+```
 
+## Tools
 
+| tool | what it does | writes |
+|---|---|---|
+| `eyecandy_list_categories` | the 10 categories and how many techniques each holds | – |
+| `eyecandy_list_techniques` | browse, filter by category, sort by name, category or example count, paginate | – |
+| `eyecandy_search_techniques` | ranked keyword search over names, aliases, tags, descriptions and examples | – |
+| `eyecandy_get_technique` | full record by slug, name or alias, with related techniques and examples | – |
+| `eyecandy_random_technique` | one to ten random picks, optionally from one category | – |
+| `eyecandy_save_technique` | create a technique, or change the fields you pass | yes |
+| `eyecandy_add_example` | add a work that uses the technique: title, creator, year, link, notes | yes |
 
-<!-- CONTRIBUTING -->
-## Contributing
+Read tools take `response_format`: `markdown` (default) or `json`. Results stay under 25,000 characters and say
+which offset to ask for next.
 
-Contributions are welcome, especially better descriptions and real-world examples.
+**Categories:** Camera Movement · Angle & Framing · Lens & Optics · Editing & Transitions · Time & Speed ·
+VFX & Compositing · Light & Color · Animation & Craft · Style & Aesthetic · Format & Subject
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+## Install
 
-To change the bundled data, edit `scripts/build_seed.py` and regenerate, rather than editing the JSON by hand. Run the smoke test before opening a PR.
+```bash
+git clone https://github.com/Sebastianrodaaa/eyecandy-mcp && cd eyecandy-mcp
+uv sync
+uv run python scripts/smoke.py          # starts the server, calls all seven tools, writes only to a temp copy
+```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+```bash
+claude mcp add eyecandy -- uv run --directory "$PWD" eyecandy-mcp       # Claude Code
+```
 
+Claude Desktop, in `claude_desktop_config.json`:
 
+```json
+{
+  "mcpServers": {
+    "eyecandy": {
+      "command": "uv",
+      "args": ["run", "--directory", "/absolute/path/to/eyecandy-mcp", "eyecandy-mcp"],
+      "env": { "EYECANDY_DATA_PATH": "/optional/path/to/your/techniques.json" }
+    }
+  }
+}
+```
 
-<!-- LICENSE -->
+Leave out `env` to use the bundled library. Point `EYECANDY_DATA_PATH` at your own copy to keep your examples apart
+from the repository.
+
+**Rebuild the bundled data and the banner.**
+
+```bash
+uv run python scripts/build_seed.py                  # rewrites src/eyecandy_mcp/data/techniques.json
+uv run --with pillow python scripts/banner.py        # rewrites docs/screenshots/banner.png
+```
+
+`evaluation.xml` holds ten read-only questions, each answer checked against the bundled data, for measuring how
+well a model uses the tools.
+
+## Limitations
+
+- **The definitions are mine.** Names and slugs follow the Eyecandy index, and each record links to its page there.
+  The definitions, categories, tags and links between techniques are original short summaries. A few names, such as
+  Conveyor and Shadow Box, are best guesses at what the site means.
+- **No examples ship.** The library starts empty of examples. They are what you add.
+- **No live sync.** eyecannndy.com blocks automated clients, and this project does not try to get around that. New
+  techniques on the site will not appear here until someone adds them.
+- **Search is lexical.** It matches words, not meaning. "Disorienting" finds Camera Roll and Snorricam through
+  their tags, but "vertiginous" finds nothing, even though the Dolly Zoom is tagged "vertigo".
+- **Rebuilding overwrites.** `scripts/build_seed.py` replaces the bundled file, including edits made through the
+  tools. Keep your own library in a separate file.
+
+## The Name
+
+Eyecandy is the library this one follows. The banner pairs two early machines for seeing. On the left is Dürer's
+*Draughtsman Drawing a Lute* (1525), a string and a frame used to turn a solid object into a picture. On the right
+is Muybridge's *The Horse in Motion* (1878), the photo sequence that settled whether a galloping horse ever lifts all
+four feet off the ground, and one of the experiments that led to cinema.
+
+## Inspirations
+
+- [Eyecandy](https://eyecannndy.com/), the visual technique library by Jacobi, which this project follows by name
+  and links to throughout. eyecandy-mcp is unofficial and not affiliated with it.
+- The [Model Context Protocol](https://modelcontextprotocol.io) and its Python SDK.
+
 ## License
 
-Distributed under the MIT License. See `LICENSE` for more information.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- CONTACT -->
-## Contact
-
-Sebastian Roda: [@Sebastianrodaaa](https://github.com/Sebastianrodaaa)
-
-Project Link: [https://github.com/Sebastianrodaaa/eyecandy-mcp](https://github.com/Sebastianrodaaa/eyecandy-mcp)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
-
-* [Eyecandy](https://eyecannndy.com/): the visual technique library that inspired this project
-* [Model Context Protocol](https://modelcontextprotocol.io)
-* [Best-README-Template](https://github.com/othneildrew/Best-README-Template)
-* [Img Shields](https://shields.io)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- MARKDOWN LINKS & IMAGES -->
-[contributors-shield]: https://img.shields.io/github/contributors/Sebastianrodaaa/eyecandy-mcp.svg?style=for-the-badge
-[contributors-url]: https://github.com/Sebastianrodaaa/eyecandy-mcp/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/Sebastianrodaaa/eyecandy-mcp.svg?style=for-the-badge
-[forks-url]: https://github.com/Sebastianrodaaa/eyecandy-mcp/network/members
-[stars-shield]: https://img.shields.io/github/stars/Sebastianrodaaa/eyecandy-mcp.svg?style=for-the-badge
-[stars-url]: https://github.com/Sebastianrodaaa/eyecandy-mcp/stargazers
-[issues-shield]: https://img.shields.io/github/issues/Sebastianrodaaa/eyecandy-mcp.svg?style=for-the-badge
-[issues-url]: https://github.com/Sebastianrodaaa/eyecandy-mcp/issues
-[license-shield]: https://img.shields.io/github/license/Sebastianrodaaa/eyecandy-mcp.svg?style=for-the-badge
-[license-url]: https://github.com/Sebastianrodaaa/eyecandy-mcp/blob/main/LICENSE
-[Python-shield]: https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-[Python-url]: https://www.python.org/
-[MCP-shield]: https://img.shields.io/badge/MCP_SDK_v2-000000?style=for-the-badge&logo=anthropic&logoColor=white
-[MCP-url]: https://github.com/modelcontextprotocol/python-sdk
-[Pydantic-shield]: https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white
-[Pydantic-url]: https://docs.pydantic.dev/
-[uv-shield]: https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white
-[uv-url]: https://docs.astral.sh/uv/
+MIT, see [LICENSE](LICENSE). The banner art and fonts are credited in [NOTICE.md](NOTICE.md).
